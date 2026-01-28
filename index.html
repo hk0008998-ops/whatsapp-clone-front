@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhatsApp UI Clone</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #111;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .phone {
+            width: 360px;
+            height: 720px;
+            background: #fff;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, .4);
+        }
+
+        .header {
+            background: #075e54;
+            color: #fff;
+            padding: 14px 16px 8px;
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .icons span {
+            margin-left: 14px;
+            font-size: 16px;
+        }
+
+        .tabs {
+            display: flex;
+            margin-top: 12px;
+            font-size: 14px;
+            opacity: .9;
+        }
+
+        .tab {
+            flex: 1;
+            text-align: center;
+            padding-bottom: 8px;
+        }
+
+        .tab.active {
+            border-bottom: 3px solid #fff;
+            font-weight: 600;
+        }
+
+        .chats {
+            background: #f0f2f5;
+            height: 100%;
+            overflow-y: auto;
+        }
+
+        .chat {
+            display: flex;
+            padding: 12px 14px;
+            background: #fff;
+            border-bottom: 1px solid #e6e6e6;
+        }
+
+        .avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: #ccc;
+            margin-right: 12px;
+        }
+
+        .chat-content {
+            flex: 1;
+        }
+
+        .chat-header {
+            display: flex;
+            justify-content: space-between;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .time {
+            font-size: 12px;
+            color: #666;
+        }
+
+        .last-msg {
+            margin-top: 4px;
+            font-size: 13px;
+            color: #666;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .badge {
+            background: #25d366;
+            color: #fff;
+            font-size: 11px;
+            padding: 2px 6px;
+            border-radius: 12px;
+        }
+
+        .fab {
+            position: absolute;
+            bottom: 40px;
+            right: calc(50% - 160px);
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: #25d366;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            font-size: 26px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, .3);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="phone">
+        <div class="header">
+            <div class="header-top">
+                <div>WhatsApp</div>
+                <div class="icons"><span>📷</span><span>🔍</span><span>⋮</span></div>
+            </div>
+            <div class="tabs">
+                <div class="tab">Chats</div>
+                <div class="tab">Updates</div>
+                <div class="tab">Calls</div>
+            </div>
+        </div>
+
+        <div class="chats">
+            <div class="chat">
+                <div class="avatar"></div>
+                <div class="chat-content">
+                    <div class="chat-header"><span>Hamza .k</span><span class="time">11:26 AM</span></div>
+                    <div class="last-msg">Sarah: For t… ❤️ <span class="badge">?</span></div>
+                </div>
+            </div>
+
+            <div class="chat">
+                <div class="avatar"></div>
+                <div class="chat-content">
+                    <div class="chat-header"><span>Abdullah.R</span><span class="time" style="color:#25d366">9:28
+                            AM</span></div>
+                    <div class="last-msg">📹 Video <span class="badge">4</span></div>
+                </div>
+            </div>
+
+            <div class="chat">
+                <div class="avatar"></div>
+                <div class="chat-content">
+                    <div class="chat-header"><span>huraira</span><span class="time">8:15 AM</span></div>
+                    <div class="last-msg">🍽️ Dinner soon? 🍷</div>
+                </div>
+            </div>
+
+            <div class="chat">
+                <div class="avatar"></div>
+                <div class="chat-content">
+                    <div class="chat-header"><span>Ali hassan</span><span class="time" style="color:#25d366">8:03
+                            AM</span></div>
+                    <div class="last-msg">GIF <span class="badge">2</span></div>
+                </div>
+            </div>
+
+            <div class="chat">
+                <div class="avatar"></div>
+                <div class="chat-content">
+                    <div class="chat-header"><span>Subhan</span><span class="time">Yesterday</span></div>
+                    <div class="last-msg">pls tell me you follow SingleC…</div>
+                </div>
+            </div>
+
+            <div class="chat">
+                <div class="avatar"></div>
+                <div class="chat-content">
+                    <div class="chat-header"><span>Mom</span><span class="time">Yesterday</span></div>
+                    <div class="last-msg">Mom: 😄 How was this 10 yrs ago?</div>
+                </div>
+            </div>
+
+            <div class="chat">
+                <div class="avatar"></div>
+                <div class="chat-content">
+                    <div class="chat-header"><span>Hunain</span><span class="time">Yesterday</span></div>
+                    <div class="last-msg">Did you watch the game?</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="fab">💬</div>
+</body>
+
+</html>
